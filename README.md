@@ -10,7 +10,7 @@ TMS088, Chalmers, 2025, group project
 
 - [notebooks](notebooks): Experiment comparing random walk and ARIMA on one price series.
 - [src](src): Models, evaluation and plots.
-- [data](data): Price series from the course.
+- [data](data): Price series from course.
 
 ## Build and Run
 
